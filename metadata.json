@@ -1,0 +1,7 @@
+{
+  "name": "GeoViabilidade Pro",
+  "description": "Plataforma avançada de análise de viabilidade técnica imobiliária com integração geoespacial, estudos urbanísticos e simulações financeiras em tempo real.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
